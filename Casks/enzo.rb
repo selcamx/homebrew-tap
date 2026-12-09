@@ -1,6 +1,6 @@
 cask "enzo" do
-  version "2.0.13"
-  sha256 "62753bb8cffecedd3b31bc07035b1802c644e239c0731f7a86894ac56c9c4e84"
+  version "2.0.14"
+  sha256 "b283ce1c0761411b2ad953b88b57a536d7e8fe49be19b77b7a4edf4e709a784e"
 
   url "https://github.com/selcamx/enzo/releases/download/v#{version}/Enzo-#{version}.dmg"
   name "Enzo"
