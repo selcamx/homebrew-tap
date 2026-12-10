@@ -1,6 +1,6 @@
 cask "enzo" do
-  version "2.0.14"
-  sha256 "b283ce1c0761411b2ad953b88b57a536d7e8fe49be19b77b7a4edf4e709a784e"
+  version "2.0.15"
+  sha256 "640fba6138213a6133d50ccec212b6262afc69a02ccbf391c7b435ff852f0841"
 
   url "https://github.com/selcamx/enzo/releases/download/v#{version}/Enzo-#{version}.dmg"
   name "Enzo"
@@ -13,7 +13,6 @@ cask "enzo" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :sequoia
 
   app "Enzo.app"
